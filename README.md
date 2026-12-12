@@ -1,4 +1,3 @@
-# PIDMotorController
 # ESP32 Bluetooth Motor Position Controller
 
 A motor position control system using an ESP32, AS5600 magnetic encoder, and PID controller. The target motor angle can be controlled wirelessly using Bluetooth.
