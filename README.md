@@ -2,6 +2,8 @@
 
 A motor position control system using an ESP32, AS5600 magnetic encoder, and PID controller. The target motor angle can be controlled wirelessly using Bluetooth.
 
+<img width="1536" height="1024" alt="DIY Electronics to Protractor Dial" src="https://github.com/user-attachments/assets/5143a1fc-ded5-4b56-bea3-e84ebc9e72e1" />
+
 ### Features
 - Bluetooth angle control
 - Real-time motor position feedback
